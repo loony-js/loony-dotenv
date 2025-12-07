@@ -1,0 +1,25 @@
+{
+  "name": "loony-env",
+  "version": "0.1.0",
+  "description": "Simple environment loader that reads .env files and automatically populates process.env for Node.js applications.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs"
+  ],
+  "keywords": [
+    "loony-env",
+    "loony-dotenv",
+    "dotenv",
+    "env"
+  ],
+  "author": "Sankar Boro",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loony-js/loony-dotenv.git"
+  }
+}
