@@ -1,5 +1,5 @@
 {
-  "name": "loony-env",
+  "name": "loony-dotenv",
   "version": "0.1.0",
   "description": "Simple environment loader that reads .env files and automatically populates process.env for Node.js applications.",
   "type": "module",

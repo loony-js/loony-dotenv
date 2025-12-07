@@ -23,7 +23,7 @@ function parseEnvLine(line) {
   }
 
   if (separatorIndex === -1) {
-    console.warn(`[loony-env] Skipping malformed line: ${trimmed}`);
+    console.warn(`[loony-dotenv] Skipping malformed line: ${trimmed}`);
     return null;
   }
 
@@ -58,7 +58,7 @@ function loadEnv(envPath = ".env") {
   const absolutePath = path.resolve(envPath);
 
   if (!fs.existsSync(absolutePath)) {
-    console.error(`[loony-env] .env file not found at: ${absolutePath}`);
+    console.error(`[loony-dotenv] .env file not found at: ${absolutePath}`);
     return;
   }
 
