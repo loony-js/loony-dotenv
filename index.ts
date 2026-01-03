@@ -7,7 +7,7 @@ import path from "path";
  * @param {string} line
  * @returns {{ key: string, value: string } | null}
  */
-function parseEnvLine(line) {
+function parseEnvLine(line: any) {
   const trimmed = line.trim();
 
   // Skip blank lines and comment lines
