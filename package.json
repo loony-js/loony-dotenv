@@ -4,12 +4,14 @@
   "description": "Simple environment loader that reads .env files and automatically populates process.env for Node.js applications.",
   "type": "module",
   "private": false,
-  "main": "./lib/index.js",
+  "main": "./lib/index.cjs",
+  "module": "./lib/index.js",
   "types": "./lib/index.d.ts",
   "exports": {
     ".": {
       "types": "./lib/index.d.ts",
-      "import": "./lib/index.js"
+      "import": "./lib/index.js",
+      "require": "./lib/index.cjs"
     }
   },
   "files": [
@@ -28,14 +30,14 @@
     "url": "https://github.com/loony-js/loony-dotenv.git"
   },
   "scripts": {
-    "build": "npm run clean && tsc",
-    "clean": "rm -rf lib",
-    "dev": "ts-node index.ts",
-    "prepublishOnly": "npm run clean && npm run build"
+    "clean": "rm -rf lib dist",
+    "build": "npm run clean && tsup ./index.ts --format cjs,esm --dts --out-dir lib",
+    "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@types/node": "^25.0.3",
     "ts-node": "^10.9.2",
+    "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   },
   "engines": {
