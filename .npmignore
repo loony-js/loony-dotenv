@@ -2,6 +2,7 @@
 node_modules/
 
 # Source files
+usage.js
 index.ts
 src/
 tests/
